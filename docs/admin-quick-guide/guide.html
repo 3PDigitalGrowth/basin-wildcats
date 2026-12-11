@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>Editing the Wildcats website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @font-face {
+    font-family: 'Big Shoulders';
+    src: url('../../site/src/fonts/big-shoulders-display-latin.woff2') format('woff2');
+    font-weight: 600 900;
+  }
+  @page { size: A4; margin: 0; }
+  :root { --red: #d2312e; --green: #1e6f46; --ink: #0f1210; --cream: #f6f2ea; --grey: #5d625e; --line: #e2dccf; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Barlow', sans-serif; color: var(--ink); font-size: 11.2pt; line-height: 1.45; }
+  .page { width: 210mm; height: 297mm; padding: 16mm 16mm 13mm; display: flex; flex-direction: column; overflow: hidden; }
+  .page > * { flex-shrink: 0; }
+  header { background: var(--ink); color: var(--cream); border-radius: 12px; padding: 7mm 8mm 6mm; position: relative; overflow: hidden; }
+  header::after { content: ''; position: absolute; right: -18mm; top: -18mm; width: 62mm; height: 62mm; border-radius: 50%; background: var(--green); opacity: .9; }
+  .eyebrow { font-size: 8pt; letter-spacing: .24em; text-transform: uppercase; color: #c9c2b4; font-weight: 600; position: relative; z-index: 1; }
+  h1 { font-family: 'Big Shoulders', sans-serif; font-weight: 900; font-size: 34pt; line-height: .95; text-transform: uppercase; margin: 2mm 0 2.5mm; position: relative; z-index: 1; }
+  h1 span { color: var(--red); }
+  header p { color: #e6e0d4; max-width: 125mm; position: relative; z-index: 1; }
+  .start { margin: 7mm 0 6mm; border: 1.5px solid var(--red); border-radius: 10px; padding: 4mm 5mm; }
+  h2 { font-family: 'Big Shoulders', sans-serif; font-weight: 800; font-size: 14.5pt; text-transform: uppercase; letter-spacing: .02em; margin-bottom: 1.5mm; }
+  .start h2 { color: var(--red); }
+  ol { padding-left: 5mm; }
+  ol li { margin-bottom: .8mm; }
+  .url { font-weight: 700; color: var(--green); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm 8mm; margin-top: 2mm; }
+  .job { border-top: 2px solid var(--ink); padding-top: 2.2mm; }
+  .job p { color: #262a27; }
+  .path { display: block; font-weight: 600; font-size: 9.4pt; color: var(--green); margin-bottom: .8mm; }
+  footer { margin-top: auto; padding-top: 3mm; border-top: 1px solid var(--line); display: flex; justify-content: space-between; font-size: 8.6pt; color: var(--grey); }
+  footer strong { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="eyebrow">The Basin Wildcats Basketball Club</div>
+    <h1>Editing the <span>website</span></h1>
+    <p>Every word, photo, sponsor and committee contact on the site can be changed from the admin. It works much like WordPress: open something, change it, press Publish.</p>
+  </header>
+
+  <section class="start">
+    <h2>Signing in the first time</h2>
+    <ol>
+      <li>Go to <span class="url">basin-wildcats.vercel.app/admin</span> and click <b>Forgot password?</b></li>
+      <li>Type the email address your account was set up with and press the button.</li>
+      <li>An email from <b>The Basin Wildcats</b> arrives with a link. Open it within an hour, choose a password, and you are in. Check the junk folder if it has not arrived after a few minutes.</li>
+    </ol>
+  </section>
+
+  <div class="grid">
+    <div class="job">
+      <h2>Change a page</h2>
+      <span class="path">Pages &rsaquo; open the page</span>
+      <p>The <b>Hero</b> tab is the dark banner at the top, the <b>Content</b> tab is everything below it. Edit, then press <b>Publish changes</b>. The eye icon shows a preview first.</p>
+    </div>
+    <div class="job">
+      <h2>Post club news</h2>
+      <span class="path">News &rsaquo; +</span>
+      <p>A title, a photo and a few sentences, then <b>Publish</b>. Set a future date and it goes up by itself on the day. The newest story shows on the homepage.</p>
+    </div>
+    <div class="job">
+      <h2>Add or swap a photo</h2>
+      <span class="path">Media &rsaquo; +</span>
+      <p>Upload the photo and describe it in a few words (this helps people using screen readers). Then choose it inside the page or news post where it belongs.</p>
+    </div>
+    <div class="job">
+      <h2>Committee and contacts</h2>
+      <span class="path">Site settings &rsaquo; Contact</span>
+      <p>The committee list lives here, and the Committee page and contact details across the site update from it. The <b>Shop orders email</b> here gets a copy of every order.</p>
+    </div>
+    <div class="job">
+      <h2>Sponsors</h2>
+      <span class="path">Sponsors &rsaquo; open one, or +</span>
+      <p>Name, logo and website. Tick <b>Active</b> to show a sponsor and untick to hide them without losing anything. Lower <b>Order</b> numbers show first.</p>
+    </div>
+    <div class="job">
+      <h2>Give someone access</h2>
+      <span class="path">Users &rsaquo; +</span>
+      <p>Add their name and email and choose a role: <b>Editor</b> for most volunteers, <b>Admin</b> for the executive. They sign in using the three steps above.</p>
+    </div>
+  </div>
+
+
+  <footer>
+    <span>Stuck, or something looks wrong? Email <strong>alex@3pdigital.com.au</strong> and we will sort it.</span>
+    <span>3P Digital, December 2026</span>
+  </footer>
+</div>
+</body>
+</html>

@@ -341,3 +341,28 @@ page lists all three groups and the Team managers and Coaches pages link their
 own. The embed shows the page header and Follow button only, because Facebook
 shows the post timeline to logged-in visitors alone. Script:
 `site/src/scripts/fees-and-facebook-oct-2026.ts`.
+
+## 12. Mel's emails of 9 and 16 November, built 11 Dec 2026
+
+Both went unanswered until 11 Dec, when Mel chased. Source files saved in
+`content/client-assets/2026-11-16/` (gitignored).
+
+| Their ask | What shipped |
+|-----------|--------------|
+| Swap the "basketball man" for our Wildcat | Mel's fist-pump Wildcat now fills the homepage hero, standing on the stat bar in front of a green centre circle (the News hero's device). New hero option, Image style: photo or cut-out, so the club can swap it back or use another figure |
+| Current sponsors and logos | Barry Plant Boronia, McDonald's (Kilsyth, Ferntree Gully and Knoxfield), Cafe Brontos (the business's own name, cafebrontos.com.au; Mel wrote "Brontos Cafe") and Domino's, logos cut from the club's "Proudly supported by" graphic. Richardson Arch Group hidden, not deleted |
+| Committee members | Rachel Barclay (Treasurer), Ruth Howard (Merchandise, no email yet). The Committee page now reads Site settings > Contact, so the club edits the list in one place. AGM nominations section removed now the AGM has passed |
+| Take bank details off | Replaced with a "Paying your fees" note: PlayHQ, or email the Treasurer for bank details |
+| Shop orders to the right person | The Shop orders email setting already exists (Site settings > Contact). Still the Secretary until Ruth's email arrives |
+| Can we edit it ourselves? | Yes. Mel has an Admin login; she sets her password with Forgot password. One-page guide in `docs/admin-quick-guide/` |
+
+Also fixed: no email had ever been sent by the site, because no Resend key was
+set. A send-only key went live on 11 Dec 2026; a test password reset reached
+alex@ from "The Basin Wildcats". And the hero srcset listed the square and og
+crops, so browsers showed the hero image as a 500px square; crops are now left
+out of every srcset. Script: `site/src/scripts/club-updates-dec-2026.ts`.
+
+Checked 11 Dec 2026 in Chromium at 1280, 1440, 1800 and 390 wide, and in
+WebKit at 1440 and 390 (same boxes; Windows WebKit draws the display font thin,
+a test-browser quirk).
+

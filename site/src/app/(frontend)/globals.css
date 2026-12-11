@@ -1862,9 +1862,14 @@ main {
   font-size: 13px;
   color: var(--grey);
 }
+/* One logo height for every sponsor; a wide wordmark is capped so it does
+   not outweigh the square ones or overflow a phone column. */
 .sponsor img {
-  max-height: 56px;
+  height: 56px;
   width: auto;
+  max-width: min(100%, 180px);
+  object-fit: contain;
+  border-radius: 6px;
   margin: 0 auto 12px;
 }
 .sponsor p {

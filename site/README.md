@@ -36,6 +36,7 @@ carries the app secrets. Both are ignored by git.
 | `pnpm seed:shop` | Size variants and the Grey Hoodie product (idempotent) |
 | `pnpm sync:instagram` | Pull the latest Instagram posts once, copying every missing reel video (the cron does this every six hours in production, two reel videos per run) |
 | `pnpm payload run src/scripts/committee-feedback-oct-2026.ts` | Applies the committee's 12 Oct 2026 feedback: homepage quick links and film reel, committee contacts, sponsors, AGM 2026 post (idempotent) |
+| `pnpm payload run src/scripts/club-updates-dec-2026.ts` | Mel's 9 and 16 Nov 2026 emails: the Wildcat in the homepage hero, four sponsors with logos, committee from Site settings, bank details off the Fees page (idempotent) |
 
 Schema changes always go through migrations; `push` is off so development and
 production databases stay identical.

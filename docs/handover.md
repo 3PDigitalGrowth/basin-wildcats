@@ -25,7 +25,7 @@ and shared through the admin's own invite flow.
 | GitHub `basin-wildcats` | Source code | 3PDigitalGrowth | Transfer to a club GitHub organisation |
 | Stripe | Shop payments | Not created yet | Club creates the account; 3P adds the keys |
 | ScrapeCreators | Instagram feed pull | 3P Digital | Stays with 3P (covered under the SCCS arrangement) |
-| Resend (email) | Form and order emails | 3P Digital domain | Optional move to a club domain later |
+| Resend (email) | Form, order and password emails, sent as "The Basin Wildcats" from noreply@3pdigital.com.au. Send-only key "Basin Wildcats website", live since 11 Dec 2026 | 3P Digital domain | Optional move to a club domain later |
 | Domain basinwildcats.com | Address | Unknown registrant at GoDaddy | See "Domain" below |
 
 3P Digital keeps collaborator access on every service after transfer so
@@ -75,15 +75,21 @@ GoDaddy. Nobody on the committee had located the login by 17 September 2026.
 
 ## Still to collect from the club
 
+Updated 11 December 2026.
+
 1. Club email to own the accounts above.
-2. GoDaddy status and original registrant.
-3. Mascot source artwork and costume photos (the site uses cut-outs from the
-   club's own Instagram graphics as placeholders).
-4. Stripe account under the club, then live keys.
-5. Facebook page URL and the members group link (Site settings, Social tab).
-6. Current season fees and dates to replace the 2025 table.
-7. Names and emails for the committee editors.
-8. Any milestone certificate files, if the club has them offline.
+2. Domain: the GoDaddy login for basinwildcats.com was not found (Mel, 11 Dec
+   2026). Waiting on the club to confirm a new domain and who registers it.
+3. Stripe account under the club, then live keys (asked of the Treasurer on
+   23 Oct 2026, no reply yet).
+4. Ruth Howard's email (Merchandise), to receive shop orders.
+5. Vice President and Secretary names after the 11 Nov 2026 AGM.
+6. Any milestone certificate files, if the club has them offline.
+
+Received: mascot artwork and costume photos (Oct and Nov 2026), Facebook page
+and groups, Summer 2026/27 fees, current sponsors and logos. Admin access: Mel
+Jones (Admin) since 11 Dec 2026; she adds the rest of the committee from
+Users. The one-page guide for editors is `docs/admin-quick-guide/`.
 
 ## Support
 
