@@ -20,12 +20,18 @@ type Props = {
  * from the size variants Payload generated at upload (300 to 1920px wide), so
  * phones do not download the 1400px original. Plain <img>: no runtime
  * optimiser, no remotePatterns, and the CDN does the caching.
+ *
+ * Only variants with the original's shape go in the srcset. The square and
+ * og variants are crops, and a browser that picks one of them by width shows
+ * a cropped picture (the homepage hero showed a 500px square for this reason).
  */
 export const srcSetFor = (media: Media): string | undefined => {
   const sizes = media.sizes
   if (!sizes) return undefined
+  const ratio = media.width && media.height ? media.width / media.height : null
   const entries = Object.values(sizes)
     .filter((s) => s && s.url && s.width)
+    .filter((s) => !ratio || !s!.height || Math.abs(s!.width! / s!.height - ratio) / ratio < 0.02)
     .map((s) => `${s!.url} ${s!.width}w`)
   if (media.url && media.width) entries.push(`${media.url} ${media.width}w`)
   return entries.length > 1 ? entries.join(', ') : undefined

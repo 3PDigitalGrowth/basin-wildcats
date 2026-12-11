@@ -12,12 +12,24 @@ import { hrefFromLink } from '@/utilities/hrefFromLink'
 
 /**
  * The approved homepage hero: dark card with faint court linework, condensed
- * display headline with an outlined word and a red word, player cut-out, and
- * a stat bar fed from Site settings. Header sits inside the same card.
+ * display headline with an outlined word and a red word, a player photo or a
+ * cut-out (the Wildcat) standing on the green club circle, and a stat bar fed
+ * from Site settings. Header sits inside the same card.
  */
 export const ClubHero: React.FC<Page['hero']> = async (props) => {
-  const { eyebrow, title, titleKnock, titleAccent, richText, links, media, showStats, statsNote } =
-    props || {}
+  const {
+    eyebrow,
+    title,
+    titleKnock,
+    titleAccent,
+    richText,
+    links,
+    media,
+    mediaStyle,
+    showStats,
+    statsNote,
+  } = props || {}
+  const cutout = mediaStyle === 'cutout'
   const settings = (await getCachedGlobal('site-settings', 0)()) as SiteSetting
   const image = media && typeof media === 'object' ? (media as Media) : null
   const stats = showStats !== false ? settings?.stats || [] : []
@@ -83,7 +95,7 @@ export const ClubHero: React.FC<Page['hero']> = async (props) => {
           </div>
 
           {image?.url && (
-            <figure className="hero-figure">
+            <figure className={`hero-figure${cutout ? ' is-cutout' : ''}`}>
               <Img media={image} sizes={heroSizes} priority fallbackWidth={800} fallbackHeight={1000} />
             </figure>
           )}

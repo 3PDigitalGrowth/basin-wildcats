@@ -771,6 +771,45 @@ main {
   mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
   filter: contrast(1.04) saturate(1.02);
 }
+/* Cut-out style: the figure stands on the stat bar in front of a green centre
+   circle ringed by a court line, the same device as the News hero. Black fur
+   on the ink card needs the circle behind it to read. */
+.hero-figure.is-cutout {
+  --disc: min(84%, 430px);
+  min-height: 0;
+  padding-top: clamp(12px, 2vw, 28px);
+  isolation: isolate;
+}
+.hero-figure.is-cutout::before,
+.hero-figure.is-cutout::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  z-index: -1;
+}
+.hero-figure.is-cutout::before {
+  bottom: 7%;
+  width: var(--disc);
+  background: radial-gradient(circle at 50% 35%, var(--green) 0 58%, var(--green-deep) 100%);
+}
+.hero-figure.is-cutout::after {
+  bottom: calc(7% - 18px);
+  width: calc(var(--disc) + 36px);
+  border: 1.5px solid rgba(246, 242, 234, 0.2);
+}
+.hero-figure.is-cutout img {
+  width: auto;
+  max-width: 100%;
+  height: clamp(340px, 38vw, 560px);
+  object-fit: contain;
+  object-position: bottom center;
+  -webkit-mask-image: none;
+  mask-image: none;
+  filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.5));
+}
 .hero-stats {
   position: relative;
   z-index: 3;

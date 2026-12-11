@@ -92,6 +92,21 @@ export const hero: Field = {
       },
     },
     {
+      name: 'mediaStyle',
+      type: 'select',
+      label: 'Image style',
+      defaultValue: 'photo',
+      options: [
+        { label: 'Photo, fading into the stat bar', value: 'photo' },
+        { label: 'Cut-out standing on the green club circle', value: 'cutout' },
+      ],
+      admin: {
+        condition: (_, { type } = {}) => type === 'club',
+        description:
+          'Use the circle for the Wildcat or any figure on a transparent background (PNG or WebP).',
+      },
+    },
+    {
       name: 'showStats',
       type: 'checkbox',
       defaultValue: true,

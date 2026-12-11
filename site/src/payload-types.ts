@@ -267,6 +267,10 @@ export interface Page {
      * Club hero: a cut-out player on a transparent background. Page hero: any photo.
      */
     media?: (number | null) | Media;
+    /**
+     * Use the circle for the Wildcat or any figure on a transparent background (PNG or WebP).
+     */
+    mediaStyle?: ('photo' | 'cutout') | null;
     showStats?: boolean | null;
     statsNote?: string | null;
   };
@@ -2044,6 +2048,7 @@ export interface PagesSelect<T extends boolean = true> {
               id?: T;
             };
         media?: T;
+        mediaStyle?: T;
         showStats?: T;
         statsNote?: T;
       };
